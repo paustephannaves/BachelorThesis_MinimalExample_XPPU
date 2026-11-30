@@ -1,7 +1,4 @@
-# AKGbAtASAiMFP_Bachelors_Thesis_PauStephanNaves_minimalistic_example
-
-This repository consists of the minimal example used in the above mentioned bachelor's thesis
-to explain the basic functionality of the intended framework.
+# BachelorThesis_MinimalExample_xPPU
 
 ## Prerequisites
 
@@ -19,4 +16,4 @@ set the path explicitly:
     JAVA_EXE=/path/to/java python minimalbeispiel.py
 
 The script prints the derived knowledge and the finding for each of the three test runs,
-and writes the ontology to `minimal_kb.owl` (can be opened in Protégé).
+and writes the ontology to `minimal_kb.owl`.
